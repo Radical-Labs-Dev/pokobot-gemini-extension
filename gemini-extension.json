@@ -1,0 +1,10 @@
+{
+  "name": "pokobot",
+  "version": "1.0.0",
+  "description": "Set, list and cancel reminders that arrive on your WhatsApp. Sign in once with your WhatsApp number, then ask Gemini to remind you about anything, once or on repeat.",
+  "mcpServers": {
+    "pokobot": {
+      "httpUrl": "https://mcp.pokobot.com/mcp"
+    }
+  }
+}
